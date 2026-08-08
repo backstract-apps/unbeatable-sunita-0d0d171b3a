@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: unbeatable-sunita-0d0d171b3a-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: unbeatable-sunita-0d0d171b3a
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
